@@ -2,6 +2,8 @@
   <img src="assets/header.svg" alt="Terminal running figlet: jpisgeek. senior systems engineer // datacenter · homelab · privacy-first" />
 </p>
 
+<p align="center"><a href="https://blog.slogd.net">Blog · blog.slogd.net</a></p>
+
 ```text
 $ neofetch
   ┌──────────────────────┐    jason@jpisgeek
